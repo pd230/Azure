@@ -5,13 +5,25 @@
 		"factoryName": {
 			"value": "anshdfpractice"
 		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
 		"Source_link_accountKey": {
+			"value": ""
+		},
+		"filtered_files_accountKey": {
 			"value": ""
 		},
 		"sink_link_accountKey": {
 			"value": ""
 		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://celebnexasa.dfs.core.windows.net/"
+		},
 		"Source_link_properties_typeProperties_url": {
+			"value": "https://celebnexasa.dfs.core.windows.net/"
+		},
+		"filtered_files_properties_typeProperties_url": {
 			"value": "https://celebnexasa.dfs.core.windows.net/"
 		},
 		"sink_link_properties_typeProperties_url": {
