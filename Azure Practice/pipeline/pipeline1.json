@@ -109,11 +109,11 @@
 										},
 										"inputs": [
 											{
-												"referenceName": "DelimitedText3",
+												"referenceName": "DelimitedText5",
 												"type": "DatasetReference",
 												"parameters": {
 													"filename": {
-														"value": "item().name",
+														"value": "@item().name",
 														"type": "Expression"
 													}
 												}
@@ -121,8 +121,14 @@
 										],
 										"outputs": [
 											{
-												"referenceName": "DelimitedText4",
-												"type": "DatasetReference"
+												"referenceName": "DelimitedText6",
+												"type": "DatasetReference",
+												"parameters": {
+													"filename": {
+														"value": "@item().name",
+														"type": "Expression"
+													}
+												}
 											}
 										]
 									}
