@@ -1,0 +1,16 @@
+{
+	"name": "anshdfpractice",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b78f2afe-2d3b-4cce-8522-480195eb48d8",
+		"tenantId": "69471d69-7079-4223-b2df-4e3ef2242fad"
+	}
+}
